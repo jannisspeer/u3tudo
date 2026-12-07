@@ -41,7 +41,11 @@ Edit `thesis.typ` to set your thesis metadata:
   submission-date: "1. August 2025",
   defense-date: "1. October 2025",
   tucolor: true,           // TU green accent color
-  binding-correction: 12mm, // binding offset
+  binding-correction: 12mm, // binding offset (added to left/inner margin)
+  left-margin: 25mm,          // inner margin when two-sided
+  right-margin: 25mm,         // outer margin when two-sided
+  top-margin: 30mm,
+  bottom-margin: 35mm,
   two-sided: false,         // double-sided printing (binding correction on inner side, running heading and page number on outer side)
   line-numbers: false,      // show line numbers in main matter (for review drafts)
   logo: read("logos/tu-logo.svg", encoding: none),
@@ -102,7 +106,7 @@ Edit `thesis.typ` to set your thesis metadata:
 - Lettered appendix chapters (A, B, C, ...)
 - Running headers with current chapter title and header line
 - Optional TU green accent color (`tucolor: true`)
-- Configurable binding correction
+- Configurable page margins and binding correction
 - Optional double-sided printing (`two-sided: true`): binding correction on the inner side, running heading and page number on the outer side
 - Optional line numbering in main matter (`line-numbers: true`): continuous line numbers for review drafts, suppressed in figures, tables, and code blocks
 - Bibliography support via Typst's built-in `bibliography()`
@@ -129,6 +133,10 @@ Edit `thesis.typ` to set your thesis metadata:
 | `defense-date`             | `""`                            | Date of oral defense                      |
 | `tucolor`                  | `false`                         | Use TU green accent color                 |
 | `binding-correction`       | `12mm`                          | Binding correction offset                 |
+| `left-margin`              | `25mm`                          | Left margin, or inner margin when two-sided |
+| `right-margin`             | `25mm`                          | Right margin, or outer margin when two-sided |
+| `top-margin`               | `30mm`                          | Top margin                                 |
+| `bottom-margin`            | `35mm`                          | Bottom margin                              |
 | `two-sided`                | `false`                         | Double-sided printing (binding correction on inner side, running heading and page number on outer side) |
 | `line-numbers`             | `false`                         | Show continuous line numbers in main matter (for review drafts) |
 | `logo`                     | `none`                          | Logo image bytes (e.g. `read("logos/tu-logo.svg", encoding: none)`; `none` = no logo)|

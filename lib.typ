@@ -55,6 +55,10 @@
   defense-date: "",
   tucolor: false,
   binding-correction: 12mm,
+  left-margin: 25mm,
+  right-margin: 25mm,
+  top-margin: 30mm,
+  bottom-margin: 35mm,
   two-sided: false,
   line-numbers: false,
   logo: none,
@@ -72,17 +76,17 @@
   // centered.
   let page-margin = if two-sided {
     (
-      inside: 25mm + binding-correction,
-      outside: 25mm,
-      top: 30mm,
-      bottom: 35mm,
+      inside: left-margin + binding-correction,
+      outside: right-margin,
+      top: top-margin,
+      bottom: bottom-margin,
     )
   } else {
     (
-      left: 25mm + binding-correction,
-      right: 25mm,
-      top: 30mm,
-      bottom: 35mm,
+      left: left-margin + binding-correction,
+      right: right-margin,
+      top: top-margin,
+      bottom: bottom-margin,
     )
   }
 
