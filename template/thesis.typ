@@ -1,4 +1,4 @@
-#import "@preview/u3tudo:0.2.0": thesis, mainmatter, appendix, backmatter
+#import "@preview/u3tudo:0.3.0": thesis, mainmatter, appendix, backmatter
 
 #show: thesis.with(
   title: "Title of the PhD Thesis",
@@ -18,6 +18,10 @@
   defense-date: "1. October 2025",
   tucolor: true,
   binding-correction: 12mm,
+  left-margin: 25mm,
+  right-margin: 25mm,
+  top-margin: 30mm,
+  bottom-margin: 35mm,
   two-sided: false,
   line-numbers: true,
   logo: none, // read("logos/tu-logo.svg", encoding: none)
